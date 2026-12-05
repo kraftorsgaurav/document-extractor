@@ -1,0 +1,45 @@
+# Core Framework
+fastapi==0.109.2
+uvicorn==0.27.1
+python-multipart==0.0.7
+pydantic==2.6.1
+python-dateutil==2.8.2
+pytz==2024.1
+
+# PDF Processing
+PyPDF2==3.0.1
+camelot-py==0.11.0
+opencv-python-headless==4.9.0.80  # Required by camelot
+ghostscript==0.7  # Required by camelot
+PyMuPDF==1.23.26  # For fitz
+pdf2image==1.17.0  # Used for scanned PDFs
+pdfplumber==0.10.3  # Used for text extraction
+pytesseract==0.3.10  # Used for OCR
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.3  # Required by pandas
+rapidfuzz==3.6.1  # Used for fuzzy matching
+
+# Utilities
+Pillow==10.2.0  # Required by pdf2image
+python-json-logger==2.0.7
+regex==2023.12.25
+
+# RAG Implementation
+sentence-transformers>=2.2.2
+torch>=2.0.0
+langchain>=0.0.267
+numpy>=1.24.0
+
+# Model Dependencies
+transformers==4.36.2  # Required for OxaneExtractor
+sentencepiece==0.1.99  # Required for T5 tokenizer
+faiss-cpu==1.7.4  # Required for vector similarity search in the learning module
+python-Levenshtein==0.22.0  # Improves performance with rapidfuzz
+
+# FAISS Alternative (if faiss-cpu install fails)
+# scikit-learn==1.3.2  # Can be used as fallback for vector similarity
+
+# Alternative sentencepiece installation options (uncomment if needed)
+# --find-links https://github.com/google/sentencepiece/releases/download/v0.1.99/sentencepiece-0.1.99-cp310-cp310-win_amd64.whl

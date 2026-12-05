@@ -1,0 +1,22 @@
+{
+    "Capex": ["Capital Expenditure", "Capital Expense", "CapEx", "Property Acquisition", "Manufacturing Equipment", "Capital Investment", "Fixed Asset Purchase", "Plant and Equipment", "Infrastructure Expenditure"],
+    "Equity": ["Shareholders' Equity", "Owners' Equity", "Net Worth", "Stockholders' Equity", "Book Value", "Ownership Interest", "Share Capital"],
+    "Ebitda": ["EBITDA","AEBITDA", "Consolidated EBITDA", "Normalized EBITDA"],
+    "Total Revenue": ["Revenue","Net Revenue","Gross Revenue", "Total Income", "Top-Line Revenue", "Sales Revenue", "Total Sales", "Turnover"],
+    "Recurring Revenue": ["Subscription Revenue", "Recurring Income", "Ongoing Revenue", "Recurrent Income", "Repeat Revenue","Subscription And Returns"],
+    "Adjustments to EBITDA": ["EBITDA Adjustments", "EBITDA Modifications", "EBITDA Corrections","Underlying EBITDA","Consolidated EBITDA"],
+    "Net Income": ["Net Profit", "Net Earnings", "Bottom Line", "Net Revenue", "Profit After Tax", "Net Result", "Final Profit","Net Income/(Loss)"],
+    "D&A (Depreciation & Amortization)": ["Depreciation and Amortization", "D&A", "Depreciation & Amortization Expense", "Amortization of Intangibles"],
+    "Cash Interest": ["Interest Expense", "Interest Paid", "Interest Payment", "Debt Interest","Interest and other bank charges paid","Interest"],
+    "Cash": ["Cash and Cash Equivalents", "Liquid Assets", "Available Cash", "Monetary Resources", "Cash Reserves"],
+    "Qualifying Cash": ["Eligible Cash", "Qualified Cash Assets", "Permitted Cash","Cash and cash equivalents"],
+    "Super Senior OpCo Debt": ["Super Senior Operating Company Debt", "Priority Debt", "Super-Priority Debt", "Top Tier Debt"],
+    "Total 1L Debt": ["First Lien Debt", "Senior Secured Debt", "Priority Debt", "Secured Debt", "1st Lien Debt","Consolidated Total Funded Indebtedness"],
+    "Other Debt": ["Miscellaneous Debt", "Additional Liabilities", "Other Liabilities", "Various Debts","Other Local Borrowings"],
+    "Actual Taxes": ["Tax Expense", "Income Taxes", "Taxes Payable", "Corporate Tax", "Tax Liabilities", "Taxation","Taxes","Provision for income taxes"],
+    "Dividends": ["Dividend Payments", "Profit Distribution", "Shareholder Dividends", "Payouts to Shareholders"],
+    "Management Fees": ["Executive Compensation", "Management Compensation", "Advisory Fees", "Admin Fees", "Consulting Fees"],
+    "Modified Liquidity Ratio": ["Adjusted Liquidity Ratio", "Liquidity Adjustment", "Revised Liquidity Ratio"],
+    "Debt Amortization": ["Loan Amortization", "Debt Repayment", "Principal Repayment", "Amortization of Debt"],
+    "Actual Interest": ["Interest Expense", "Interest Costs", "Accrued Interest", "Payable Interest","Interest expense, net"]
+}
